@@ -12,6 +12,19 @@ module.exports = {
   output: {
     clean: true
   },
+  plugins: [
+    new (require('@rspack/core').CopyRspackPlugin)({
+      patterns: [
+        { from: 'index.html', to: 'index.html' },
+        { from: 'customize.json', to: 'customize.json' },
+        { from: 'style', to: 'style' },
+        { from: 'script', to: 'script' },
+        { from: 'img', to: 'img' },
+        { from: 'fonts', to: 'fonts' },
+        { from: 'music', to: 'music' }
+      ]
+    })
+  ],
   builtins: {
     html: [{
       template: './index.html',
