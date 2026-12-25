@@ -1,0 +1,30 @@
+{
+  "greeting": "Hey",
+  "name": "Birthday Girl",
+  "greetingText": "So glad to have crossed paths with the most wonderful you!",
+  "wishText": "May every year be brighter than the last, and may joy follow you always.",
+  "imagePath": "img/lydia2.png",
+  "text1": "Today is your Birthday!!! :D",
+  "textInChatBox": "Wishing you a truly wonderful Happy Birthday!!! So much joy and love...",
+  "sendButtonLabel": "Send",
+  "text2": "I wanted to give you a surprise",
+  "text3": "I thought about it for a long time",
+  "text4": "I realised, I wanted to do something",
+  "text4Adjective": "special",
+  "text5Entry": "Because,",
+  "text5Content": "You are so very Special",
+  "smiley": ":)",
+  "bigTextPart1": "S",
+  "bigTextPart2": "O",
+  "wishHeading": "Happy Birthday!",
+  "outroText": "I hope you liked this little surprise!",
+  "replayText": "Click here if you want to watch it again! Or...",
+  "outroSmiley": ":)",
+  "music": "./music/sada-nannu.mp3",
+  "fonts": [
+    {
+      "name": "Dancing Script",
+      "path": "https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap"
+    }
+  ]
+}
